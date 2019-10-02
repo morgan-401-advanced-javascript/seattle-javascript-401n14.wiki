@@ -1,10 +1,19 @@
 ## Read
 Inheritance
 [Link](https://medium.com/javascript-scene/3-different-kinds-of-prototypal-inheritance-es6-edition-32d777fa16c9)
-![Prototype flow](https://github.com/morgan-401-advanced-javascript/seattle-javascript-401n14/blob/master/wikipics/prototypeflow.png)
+Prototype Chain:
+![Prototype chain](https://github.com/morgan-401-advanced-javascript/seattle-javascript-401n14/blob/master/wikipics/prototypeflow.png)
 
 YouDontKnowJS - Chapter 3: Objects
 [Link](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/this-object-prototypes/ch3.md)
+
+6 primary types:
+* string
+* number
+* boolean
+* null
+* undefined
+* object
 
 
 Eloquent JS - Functional Programming 
