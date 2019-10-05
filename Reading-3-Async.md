@@ -4,9 +4,11 @@ fs Module Docs
 [Link](https://nodejs.org/dist/latest-v6.x/docs/api/fs.html)
 
 Understanding Error-First Callbacks
-
 [Link](http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/)
+There’s really only two rules for defining an error-first callback:
 
+The first argument of the callback is reserved for an error object. If an error occurred, it will be returned by the first err argument.
+The second argument of the callback is reserved for any successful response data. If no error occurred, err will be set to null and any successful data will be returned in the second argument.
 Eloquent JavaScript - Async (Chapter 11)
 [Link](https://eloquentjavascript.net/11_async.html)
 
