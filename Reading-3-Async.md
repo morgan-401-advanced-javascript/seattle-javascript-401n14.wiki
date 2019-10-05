@@ -25,6 +25,7 @@ MDN - async/await
 Understanding Jest Mocks
 # Watch
 What the Heck is the Event Loop Anyway?
+[Link](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 Bookmark
 Loupe
 Mock Functions
