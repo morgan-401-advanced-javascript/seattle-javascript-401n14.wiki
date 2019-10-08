@@ -19,4 +19,4 @@ There are mainly three different types of data models:
 * Rules and derived data that are relevant to the processes of the application(s) the logical data model serves.”
 * “A conceptual data model is a model of the things in the business and the relationships among them, rather than a model of the data about those things. So in a conceptual data model, when you see an entity type called car, then you should think about pieces of metal with engines, not records in databases. As a result, conceptual data models usually have few, if any, attributes.”
 
-## Data Modeling Explained in 10 Minutes or Less
+## Data Modeling Explained in 10 Minutes or Less [Link](https://www.credera.com/blog/technology-solutions/data-modeling-explained-in-10-minutes-or-less/)
