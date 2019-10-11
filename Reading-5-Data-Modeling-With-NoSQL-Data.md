@@ -8,6 +8,13 @@
 
 ## NoSQL Modeling Techniques
 [Link](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
+* (1) Denormalization
+* (2) Aggregates
+* (3) Application Side Joins
+* (3) Application Side Joins
+* (4) Atomic Aggregates
+* (5) Enumerable Keys
+
 
 # Watch
 ## SQL vs NoSQL
