@@ -10,4 +10,7 @@
 # Skim and Bookmark
 
 ## mongoose subdocs
+[Link](https://mongoosejs.com/docs/subdocs.html)
+
 ## mongoose populate virtuals
+[Link](https://mongoosejs.com/docs/populate.html#populate-virtuals)
