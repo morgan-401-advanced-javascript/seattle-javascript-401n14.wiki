@@ -5,6 +5,16 @@ In the context of an HTTP transaction, basic access authentication is a method f
 
 ## Read Intro to JWT
 [link](https://jwt.io/introduction/)
+
+In its compact form, JSON Web Tokens consist of three parts separated by dots (.), which are:
+
+Header
+Payload
+Signature
+Therefore, a JWT typically looks like the following.
+
+`xxxxx.yyyyy.zzzzz`
+
 ## Read OWASP Auth CheatSheet
 [link](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
 
