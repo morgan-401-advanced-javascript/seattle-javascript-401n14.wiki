@@ -1,6 +1,8 @@
 # Read
 ## Read Basic Auth
 [link](https://en.wikipedia.org/wiki/Basic_access_authentication)
+In the context of an HTTP transaction, basic access authentication is a method for an HTTP user agent (e.g. a web browser) to provide a user name and password when making a request. In basic HTTP authentication, a request contains a header field in the form of Authorization: Basic <credentials>, where credentials is the base64 encoding of id and password joined by a single colon :.
+
 ## Read Intro to JWT
 [link](https://jwt.io/introduction/)
 ## Read OWASP Auth CheatSheet
