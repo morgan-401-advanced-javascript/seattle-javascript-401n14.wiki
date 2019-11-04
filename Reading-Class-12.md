@@ -1,4 +1,4 @@
-# Read
+# Read- Bearer Authorization
 ## intro to jwt
 [link ](https://jwt.io/introduction/)
 In its compact form, JSON Web Tokens consist of three parts separated by dots (.), which are:
