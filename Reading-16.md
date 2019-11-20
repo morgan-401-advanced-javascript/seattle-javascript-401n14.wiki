@@ -20,6 +20,12 @@ While IP has a complete mechanism for addressing known as IP addresses, TCP has 
 
 
 * TCP is a connection-oriented protocol, which means a connection is established and maintained until the application programs at each end have finished exchanging messages. It determines how to break application data into packets that networks can deliver, sends packets to and accepts packets from the network layer, manages flow control, and—because it is meant to provide error-free data transmission—handles retransmission of dropped or garbled packets as well as acknowledgement of all packets that arrive.  In the Open Systems Interconnection (OSI) communication model, TCP covers parts of Layer 4, the Transport Layer, and parts of Layer 5, the Session Layer.
+## Vocab
+### Protocol
+Set of rules to do something
+### HTTP
+HyperText Transfer Protocol - set of rules and standards for transferring data on the web
+### 
 
 # Skim
 ## Build a TCP Server (code only)
