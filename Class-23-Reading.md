@@ -16,9 +16,9 @@ Custom Hooks are JavaScript functions whose names are prefixed with the word use
 
 ## 10 essential react hooks
 [Link](https://blog.bitsrc.io/10-react-custom-hooks-you-should-have-in-your-toolbox-aa27d3f5564d?gi=ffe5e61883a)
-Skim
-socket.io + react
-Bookmark
-socket.io docs
-socket.io client library
-nmq/q
+# Skim
+## socket.io + react
+# Bookmark
+## socket.io docs
+## socket.io client library
+## nmq/q
