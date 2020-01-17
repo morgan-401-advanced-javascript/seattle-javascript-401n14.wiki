@@ -1,5 +1,7 @@
 # Read
 ## worlds easiest guide to redux [Link](https://www.freecodecamp.org/news/understanding-redux-the-worlds-easiest-guide-to-beginning-redux-c695f45546f6/)
+* The Redux Store can be likened to the Bank Vault. It holds the state of your application — and keeps it safe.
+
 ## testing with redux and enzyme [Link](https://medium.com/netscape/testing-a-react-redux-app-using-jest-and-enzyme-b349324803a9)
 ## testing reducers [Link](https://medium.com/@netxm/testing-redux-reducers-with-jest-6653abbfe3e1)
 # Watch
